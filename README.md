@@ -1,4 +1,4 @@
-# WebGL Scene Delivery
+# WebGL Scene Delivery by Hanzla
 
 Plan and deliver a browser 3D scene with asset budgets, camera checks and a practical fallback.
 
